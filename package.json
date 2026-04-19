@@ -1,0 +1,14 @@
+{
+  "name": "ideate-ai",
+  "version": "1.0.0",
+  "description": "An analytics and discovery platform for startup ideas featuring a gamified, scenario-based simulation.",
+  "scripts": {
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "node backend/server.js",
+    "start:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
